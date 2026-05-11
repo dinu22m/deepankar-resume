@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Times New Roman', serif;
+    font-size: 17px;
+    background: #f4f4f4;
+    padding: 25px;
+    color: #222;
+}
+
+.name {
+    font-size: 34px;
+    font-variant: small-caps;
+    text-align: center;
+    letter-spacing: 2px;
+}
+
+.contact {
+    padding-top: 5px;
+    display: flex;
+    justify-content: space-evenly;
+    font-size: 14px;
+}
+
+.Summary {
+    font-size: 24px;
+    font-variant: small-caps;
+    border-bottom: 1.5px solid #777;
+}
+
+.SUMMARY {
+    text-align: justify;
+    line-height: 1.4;
+}
+
+.SUMMARY p {
+    padding-top: 10px;
+}
+
+.Experience {
+    font-size: 24px;
+    font-variant: small-caps;
+    border-bottom: 1.5px solid #777;
+}
+
+.EXPERIENCE {
+    text-align: justify;
+    line-height: 1.4;
+}
+
+.Tech {
+    font-size: 24px;
+    font-variant: small-caps;
+    border-bottom: 1.5px solid #777;
+}
+
+.TECH_SKILL {
+    text-align: justify;
+    line-height: 1.4;
+}
+
+.Projects {
+    font-size: 24px;
+    font-variant: small-caps;
+    border-bottom: 1.5px solid #777;
+}
+
+.PROJECTS {
+    text-align: justify;
+    line-height: 1.4;
+    ;
+}
+
+.Education {
+    font-size: 24px;
+    font-variant: small-caps;
+    border-bottom: 1.5px solid #777;
+}
+
+.EDUCATION {
+    line-height: 1.4;
+}
+
+.education-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.small-text {
+    font-size: 15px;
+    color: #444;
+}
+
+.Certification {
+    font-size: 24px;
+    font-variant: small-caps;
+    border-bottom: 1.5px solid #777;
+}
+
+.CERTIFICATION {
+    text-align: justify;
+    line-height: 1.4;
+}
+
+.contact,
+.SUMMARY,
+.EXPERIENCE,
+.TECH_SKILL,
+.PROJECTS,
+.EDUCATION,
+.CERTIFICATION {
+    padding-bottom: 20px;
+}
